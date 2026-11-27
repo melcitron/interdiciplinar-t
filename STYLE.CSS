@@ -1,0 +1,914 @@
+*{
+    padding: 0 ;
+    margin: 0 ;
+    box-sizing: border-box;
+
+}
+
+body {
+    background:
+        radial-gradient(
+            ellipse at center,
+            #c6ddf2 35%,
+            #8eb4d8 70%,
+            #031127 100%
+        );
+
+    overflow-x: hidden;
+    font-family: 'Playfair';
+    min-height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+}
+
+.principal{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    padding-left: 210px;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    padding: 24px;
+    width:210px;
+    min-width: 150px;
+    height: 100vh;
+    left: 0;
+    top: 0;
+
+    background-color: #04193abb;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    border-radius: 0 10px 10px 0;
+    flex-shrink: 0;
+    position: fixed;
+    
+}
+.logo{
+    width: 100px;
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+    flex-direction: column; 
+    align-items: center;
+      position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+
+}
+
+.nav> a{
+    color: #eaf3fc;
+    font-size: 20px;
+    text-decoration: none;
+    
+    
+}
+
+header > h1{
+    color: #eaf3fc;
+    font-size:20px;
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+
+   
+}
+
+.nav  > div {
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+
+
+
+.nav > a:hover{
+    background-color: #5B8CCB;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+       transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+    
+}
+
+.capa{
+     background-image: 
+           linear-gradient(
+        to right,
+        rgba(3, 17, 39, 0.75),
+        transparent 55%
+    ),
+    linear-gradient(
+        to bottom,
+        rgba(3, 17, 39, 0.65),
+        transparent 45%
+    ),
+        url("img/imagem fundo.jpeg");
+
+    display: flex;
+    width:100%;
+    min-width: 250px;
+    height:100vh;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.capa > h1{
+    color: #eaf3fc;
+    font-size: 80px;
+    padding: 64px;
+    margin-top: 25px;
+    margin-left: 30px;
+     width: 100%;
+     font-family: 'tangerine';
+}
+
+.capa > h1 > span{
+    margin-left: 375px;
+    
+}
+
+.capa > a:hover{
+    background-color: #5B8CCB;
+     transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+}
+
+
+.quemS{
+    position: absolute;
+
+    bottom: 30px;
+    right: 55px;
+   color: #eaf3fc;
+   text-decoration: none;
+   background-color: #031127;
+
+   
+   width: 225px;
+   text-align: center;
+   border-radius: 10px;
+   padding:8px;
+   box-sizing: border-box;
+   font-size: 24px;
+
+}
+
+.capa > a:hover{
+    background-color: #5B8CCB;
+}
+
+/*Qm somos*/
+
+
+.paginaQuem {
+    width: 85%;
+    margin-left: auto;
+    margin-right: 40px;
+    min-height: 100vh;
+    padding: 25px;
+  
+}
+
+/* TÍTULO */
+
+.tituloQuem {
+    text-align: center;
+    font-size: 52px;
+    color: #031127;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+/* TEXTO E IMAGENS */
+
+.conteudoQuem {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* TEXTO */
+
+.textoQuem p {
+    font-size: 34px;
+    color: #031127;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* GALERIA */
+
+.galeriaQuem {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.fotoTopo {
+    width: 575px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.fotosBaixo {
+    display: flex;
+    gap: 30px;
+}
+
+.fotosBaixo img {
+    width: 275px;
+    height: 365px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/*filmes&series*/
+
+
+.secaoCatalogo{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* TÍTULO */
+
+.tituloCatalogo{
+color: #031127;
+    font-size: 54px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* ORGANIZAÇÃO DO CARDS */
+
+.filmes{
+   display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+    max-width:1400px;
+    padding: 10px;
+}
+
+/* CARD */
+
+.filmes > div{
+    background-color: #EAF3FC;
+     width:400px;
+    min-width: 300px;
+    height: 340px;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.filmes > div > h2{
+    color: #4F75A5;
+    font-size: 22px;
+    padding: 40px 8px 8px 12px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+/* IMAGENS */
+
+.img{
+    width:100%;
+    height: 160px;
+    flex-shrink: 0;
+}
+
+.filmes > div > .img > img{
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+}
+
+/* TÍTULOS DOS CARDS */
+
+.filmes > div > h2{
+    color: #031127;
+    font-size: 22px;
+    padding: 40px 8px 8px 12px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+/* DESCRIÇÕES */
+
+.filmes > div > p{
+    color: #031127;
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 5px 12px 10px;
+    text-align: justify;
+    flex-grow: 1;
+    margin: 0;
+}
+
+.filmes > div {
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.filmes > div:hover {
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+}
+
+
+/*colecao*/
+
+.Colecao{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 35px 20px;
+}
+
+/* TÍTULO */
+
+.tituloColecao{
+    color: #031127;
+    font-size: 54px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* CARDS */
+
+.colecoes{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 0;
+}
+
+/* CADA CARD */
+
+.colecoes > div{
+    background-color: #eaf3fc;
+    width: 300px;
+    height: 670px;
+    padding: 14px;
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGENS */
+
+.imgC{
+    width: 100%;
+    height: 350px;
+    flex-shrink: 0;
+}
+
+.colecoes > div > .imgC > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TÍTULOS DOS CARDS */
+
+.colecoes > div > h2{
+    color: #031127;
+    font-size: 22px;
+    text-align: center;
+    min-height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* DESCRIÇÕES */
+
+.colecoes > div > p{
+    color: #031127;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: justify;
+    flex-grow: 1;
+    margin-top: 5px;
+}
+
+/* BOTÕES */
+
+.colecoes > div > a{
+    color: #eaf3fc;
+    background-color: #031127;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    padding: 12px;
+
+    font-size: 16px;
+    border-radius: 10px;
+    text-decoration: none;
+
+    margin-top: 12px;
+    flex-shrink: 0;
+}
+
+.colecoes > div > a:hover{
+    background-color: #5B8CCB;
+}
+
+.colecoes > div {
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.colecoes > div:hover {
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+}
+
+
+/*colecoes_saga*/
+
+
+.saga{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 52px;
+    padding: 18px;
+    justify-content: center;
+    height: 800px;
+
+}
+
+.saga > div{
+    background-color:#eaf3fc;
+    width: 400px;
+    gap:25px;
+    border-radius: 16px;
+    overflow: hidden;
+
+}
+
+.img1{
+    width: 400px;
+    height:550px;
+}
+
+.saga > div > .img1 > img{
+    width: 100%;
+    height:100% ;
+    object-fit: cover;
+    
+}
+
+.saga > div > p{
+    align-items: center;
+   font-size: 14px;
+   text-align: justify;
+   border-radius: 16px;
+   height: 100px;
+    color:#031127;
+    padding:8px;
+
+}
+
+.saga >div > h2{
+color:#031127;
+font-size: 28px;
+padding: 16px;
+margin-left: 42px;
+
+}
+
+.saga> div > h2 > span{
+ margin-left: 50px;
+}
+
+.saga> div > h2 >.garotos1{
+     margin-left: 125px;
+}
+
+.voltaColecoes{
+    position: absolute;
+  top: 40px;
+    right: 55px;
+   color: #eaf3fc;
+   text-decoration: none;
+   background-color: #031127;
+
+   
+   width: 225px;
+   text-align: center;
+   border-radius: 10px;
+   padding:8px;
+   box-sizing: border-box;
+   font-size: 20px;
+
+
+}
+ a:hover{
+    background-color: #5B8CCB;
+}
+
+/*saga2*/
+.saga > div > .antes{
+color:#031127;
+font-size: 32px;
+padding: 16px;
+margin-left: 88px;
+
+}
+
+/*saga3*/
+.saga > div > .minha{
+color:#031127;
+font-size: 32px;
+padding: 16px;
+display: flex;
+
+
+}
+
+.saga > div > .culpa{
+    align-items: center;
+   font-size: 14px;
+   text-align: justify;
+   border-radius: 16px;
+   height: 100px;
+    color:#031127;
+    padding:8px;
+
+}
+
+.saga > div {
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.saga > div:hover {
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+}
+
+
+
+/* PÁGINA DE LIVROS */
+
+.secaoLivros{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* TÍTULO */
+
+.tituloLivros{
+
+    color: #031127;
+    font-size: 52px;
+    text-align: center;
+    margin-bottom:30px;
+
+
+}
+
+/* LIVROS */
+
+.livros{
+display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+    width: 100%;
+    max-width: 1450px;
+
+}
+
+/* CARD */
+
+.livroCard{
+    background-color: #EAF3FC;
+    width: 600px;
+    height: 350px;
+    min-width: 50px;
+    min-height: 250px;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+/* IMAGENS */
+
+.livroImagens{
+
+    display: flex;
+    width: 100%;
+    height:275px;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+
+.livroImagens img{
+
+    width:175px;
+    height: 200px;
+
+    object-fit: cover;
+
+}
+
+.livroImagens .livro1{
+    width:100%;
+    height: 98%;
+}
+
+/*titulo*/
+
+.TituloL{
+    padding: 16px 16px 0 16px;
+    color: #031127;
+    font-size: 24px;
+    margin-left: 32px;
+
+}
+
+/* DESCRIÇÃO */
+
+.descricaoLivro{
+
+    margin-top: 10px;
+
+    padding: 0 8px 8px 8px;
+
+    border-radius: 13px;
+
+    background-color: #eaf3fc;
+
+}
+
+.descricaoLivro p{
+
+    color: #031127;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+
+}
+
+
+.livros > div {
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.livros > div:hover {
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 15px rgba(80, 160, 255, 0.6),
+        0 0 35px rgba(80, 160, 255, 0.5),
+        0 0 60px rgba(80, 160, 255, 0.3);
+    z-index: 2;
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .principal {
+        display: block;
+        width: 100%;
+        padding: 0;
+        padding-top: 110px;
+    }
+
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100px;
+        min-width: 0;
+        min-height: 0;
+        padding: 10px;
+        border-radius: 0;
+        flex-direction: row;
+        z-index: 1000;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+
+    .nav > a {
+        font-size: 14px;
+
+    }
+
+    .nav > a:hover{
+    width: 50px;
+}
+
+     header > h1 {
+        display: none;
+    }
+
+    /*capa*/
+
+    .capa{
+    min-width:300px;
+
+}
+
+.capa > h1{
+    font-size: 65px;
+}
+
+.capa > h1 > span{
+    margin-left: 0px;
+}
+
+.quemS{
+   width:200px;
+   font-size: 20px;
+}
+
+
+/*filme*/
+    .filmes > div{
+     width:300px;
+    height: 400px;
+
+}
+
+    .img1{
+    width: 400px;
+    height:550px;
+}
+
+/*saga*/
+
+.saga > div{
+    width:400px;
+    height:800px;
+}
+
+.img1{
+    height:500px;
+}
+
+.saga > div > .img1 > img{
+    object-fit: fill;
+    
+}
+
+    .saga> div > h2 > span{
+ margin-left: 0;
+}
+
+    .saga> div > h2 >.garotos1{
+     margin-left: 0;
+}
+
+        .saga > div > .antes{
+        margin-left:50px;
+
+}
+
+.voltaColecoes{
+   position: relative;
+    margin-left: 100px;
+
+}
+ /*livro*/
+
+.livroCard{
+    background-color: #EAF3FC;
+    width:400px;
+    min-width:300px;
+    min-height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.livroImagens{
+    display: flex;
+    width: 100%;
+    height:200px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.livroImagens img{
+    width:100%;
+    height: 100%;
+    object-fit: fill;
+
+}
+
+.livroImagens .livro1{
+    width:70%;
+}
+
+.TituloL{
+    padding: 16px 16px 0 16px;
+    color: #031127;
+    font-size: 24px;
+    margin-left: 32px;
+
+}
+
+
+.descricaoLivro{
+    margin-top: 10px;
+    padding: 0 8px 8px 8px;
+    border-radius: 13px;
+    background-color: #eaf3fc;
+
+}
+
+.descricaoLivro p{
+    color: #031127;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+
+}
+
+
+}
